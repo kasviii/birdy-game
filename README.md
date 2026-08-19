@@ -76,17 +76,4 @@ Once the primitive version feels good, we'll swap `Duck.draw()`,
 `Obstacle.draw()`, and `Coin.draw()` over to `pygame.image.load()` spritesheets
 frame-by-frame — the game loop and collision logic won't need to change, only
 the drawing calls. Let me know when you're ready and I'll walk you through it.
-
-## Deployment
-
-This is a native desktop app (webcam + native windows) so it can't go on
-GitHub Pages or Streamlit as-is — see the earlier conversation for why. Two
-realistic paths:
-
-1. **Local project (recommended for now):** just commit this folder to
-   GitHub. Anyone can `git clone`, `pip install -r requirements.txt`, download
-   the model, and run it.
-2. **Shareable executable (later, if you want):** once it's polished, package
-   with PyInstaller (`pyinstaller --onefile main.py`) and upload the resulting
-   binary to itch.io as a downloadable game — not one-click in-browser, but a
-   simple download-and-run for players.
+(did not do the sprite addition fo rnow since the was fine even with the primitive shapes)
